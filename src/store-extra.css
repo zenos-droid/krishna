@@ -1,0 +1,5 @@
+.k-track-picker{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:14px}
+.k-track-picker select{background:white;color:#222;border:1px solid #aaa;padding:8px 12px;max-width:65%}
+.k-logo b{letter-spacing:-.07em}
+.k-hero-bg{background-position:center;background-size:cover}
+.k-photo-card img,.k-store-card img{background:#222}

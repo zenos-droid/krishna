@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#9f171b"/><stop offset=".55" stop-color="#471216"/><stop offset="1" stop-color="#100d10"/></radialGradient>
+    <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#fff" stroke-opacity=".08"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v900H0z"/>
+  <g fill="none" stroke="#e9b4a5" opacity=".3"><circle cx="820" cy="440" r="340"/><circle cx="820" cy="440" r="320"/><circle cx="820" cy="440" r="300"/><circle cx="820" cy="440" r="280"/><circle cx="820" cy="440" r="260"/><circle cx="820" cy="440" r="240"/><circle cx="820" cy="440" r="220"/></g>
+  <path fill="url(#lines)" d="M0 0h1200v900H0z"/>
+  <text x="65" y="470" fill="#f5e6d5" font-family="Georgia,serif" font-size="150" font-weight="bold">KR$NA</text>
+  <text x="72" y="520" fill="#e0a49e" font-family="Arial,sans-serif" font-size="20" letter-spacing="8">ARTIST CONCEPT</text>
+</svg>
